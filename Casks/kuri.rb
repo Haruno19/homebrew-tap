@@ -1,6 +1,6 @@
 cask "kuri" do
-  version "0.2.2"
-  sha256 "05af40fd9c8b845f039e22a3268324a02556d516b0c643e645f2e1f745fe0aee"
+  version "0.2.3"
+  sha256 "384b21908daf07d06371799d2c1be1c0f2bc9a217a1e1cfe9cecb2f3dafd321b"
 
   url "https://github.com/Haruno19/kuri/releases/download/#{version}/Kuri-#{version}.dmg"
   name "Kuri"
